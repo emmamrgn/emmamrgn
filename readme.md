@@ -102,12 +102,12 @@ Bot Discord multifonction :
 
 </td>
 <td width="50%">
-
+<!--
 #### [Portfolio](https://github.com/emmamrgn/emmamrgn.github.io)
-Mon site portfolio personnel hébergé sur Netlify.
-
+Mon site portfolio personnel hébergé sur Netlify. 
+<!--
 🔗 [Voir en ligne](https://emmamorgenstern.netlify.app/)
-
+<!--
 **Tech:** `HTML` `CSS` `JavaScript`
 
 </td>
