@@ -109,7 +109,7 @@ Mon site portfolio personnel hébergé sur Netlify.
 🔗 [Voir en ligne](https://emmamorgenstern.netlify.app/)
 <!--
 **Tech:** `HTML` `CSS` `JavaScript`
-
+-->
 </td>
 </tr>
 </table>
@@ -130,7 +130,7 @@ Mon site portfolio personnel hébergé sur Netlify.
 <div align="center">
 
 <!-- ### 💬 "Code, Learn, Repeat" 🔁 -->
-
+<!--
 ⭐️ N'hésitez pas à explorer mes projets et à me contacter !
-
+-->
 </div>
