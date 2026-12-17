@@ -99,19 +99,20 @@ Bot Discord multifonction :
 - Modération et automatisation
 
 **Tech:** `Python` `Discord.py` `API Valorant`
-
+<!--
 </td>
 <td width="50%">
-<!--
+
 #### [Portfolio](https://github.com/emmamrgn/emmamrgn.github.io)
 Mon site portfolio personnel hébergé sur Netlify. 
 <!--
 🔗 [Voir en ligne](https://emmamorgenstern.netlify.app/)
 <!--
 **Tech:** `HTML` `CSS` `JavaScript`
--->
+
 </td>
 </tr>
+-->
 </table>
 <!--
 ## 📈 Statistiques GitHub
